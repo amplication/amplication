@@ -74,8 +74,9 @@ export class CommitResolver {
           },
         },
       });
+    } else {
+      builds = commit.builds;
     }
-    builds = commit.builds;
 
     //add the commit for each build
     builds?.forEach((build) => {
